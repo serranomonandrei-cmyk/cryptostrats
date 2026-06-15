@@ -1,0 +1,24 @@
+== Scenario: $50 starting equity, 10x max leverage ==
+Valid runs in scenario: 25
+
+ # strategy                  sym        tf    trades     PF    shrp  sortno   maxDD  win%   TIM  composite_score
+ 1 S1_DualMomentum           BTCUSDT    1d      1451 595.85  236.33  634.25   -5.7% 99.3% 68.9%  score=13.07
+ 2 S1_DualMomentum           BTCUSDT    4h      6931 62941.42  201.97 4512126672182.16   -1.0% 100.0% 54.9%  score=13.03
+ 3 S1_DualMomentum           ETHUSDT    4h      6628 8272.15  197.73  832.33   -3.4% 99.9% 54.5%  score=12.98
+ 4 S1_DualMomentum           BNBUSDT    4h      6311 3551.69  194.38  620.23   -4.9% 99.8% 53.9%  score=12.94
+ 5 S1_DualMomentum           SOLUSDT    4h      5285 750.12  174.44  443.28   -8.2% 99.5% 50.8%  score=12.84
+ 6 S1_DualMomentum           ETHUSDT    1d      1278 159.07  195.36  240.95  -18.9% 98.7% 63.0%  score=12.75
+ 7 S1_DualMomentum           SOLUSDT    1d       966 108.15  157.41  261.70  -15.8% 97.2% 55.7%  score=12.73
+ 8 S1_DualMomentum           BNBUSDT    1d      1129 115.48  166.60  161.37  -25.4% 98.0% 57.8%  score=12.56
+ 9 S1_DualMomentum           XRPUSDT    4h      5731 816.35  169.50  152.37  -23.8% 99.7% 48.1%  score=12.50
+10 S1_DualMomentum           DOGEUSDT   1d      1003  47.95  135.84  164.89  -27.6% 95.6% 55.7%  score=12.48
+11 S1_DualMomentum           DOGEUSDT   4h      5141 243.17  154.42  135.48  -28.7% 99.3% 47.6%  score=12.40
+12 S1_DualMomentum           XRPUSDT    1d      1160  51.35  147.39  158.58  -36.3% 96.0% 58.4%  score=12.34
+13 S3_RSI2_MeanRev           BNBUSDT    1h      1549   6.19    9.07  120.38  -33.3% 52.2% 42.5%  score=12.02
+14 S3_RSI2_MeanRev           BTCUSDT    1h      1684   8.67   10.56  150.05  -41.4% 52.9% 39.4%  score=11.83
+15 S3_RSI2_MeanRev           SOLUSDT    15m     5662  10.63   12.26  232.54  -70.8% 52.3% 40.6%  score=11.25
+16 S3_RSI2_MeanRev           ETHUSDT    1h      1536   3.52    6.12   53.19  -53.0% 52.6% 40.5%  score=10.19
+17 S3_RSI2_MeanRev           SOLUSDT    4h       330   1.09    2.93    2.14  -20.9% 52.1% 41.5%  score=6.46
+18 S3_RSI2_MeanRev           XRPUSDT    1h      1386   1.23    1.85    4.73  -36.4% 52.5% 45.8%  score=6.15
+19 S3_RSI2_MeanRev           DOGEUSDT   1h      1216   1.17    1.59    3.83  -31.6% 51.6% 45.1%  score=6.04
+20 S3_RSI2_MeanRev           SOLUSDT    1h      1386   1.07    1.13    1.76  -34.3% 52.1% 42.0%  score=5.63

@@ -1,0 +1,534 @@
+Found 24 data files
+/data/data/com.termux/files/home/cryptostrats/code/engine.py:282: RuntimeWarning: overflow encountered in scalar multiply
+  size = leverage * equity[i] * fixed_frac_equity / price
+/data/data/com.termux/files/home/cryptostrats/code/engine.py:284: RuntimeWarning: overflow encountered in scalar multiply
+  max_notional = equity[i] * leverage
+/data/data/com.termux/files/home/cryptostrats/code/engine.py:327: RuntimeWarning: invalid value encountered in scalar subtract
+  equity[i] = max(equity[i] - 0.005 * abs(pos.size * px), 0.0)
+/data/data/com.termux/files/home/cryptostrats/code/engine.py:255: RuntimeWarning: invalid value encountered in scalar subtract
+  equity[i] += pnl - fee
+/data/data/com.termux/files/home/cryptostrats/code/engine.py:261: RuntimeWarning: invalid value encountered in scalar subtract
+  "pnl": float(pnl - fee), "reason": reason,
+/data/data/com.termux/files/home/cryptostrats/code/engine.py:174: RuntimeWarning: Mean of empty slice
+  sr = float(np.sqrt(bars_per_year) * np.nanmean(r) / (np.nanstd(r) + 1e-12))
+/data/data/com.termux/files/usr/lib/python3.13/site-packages/numpy/lib/_nanfunctions_impl.py:1997: RuntimeWarning: Degrees of freedom <= 0 for slice.
+  var = nanvar(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
+/data/data/com.termux/files/home/cryptostrats/code/engine.py:177: RuntimeWarning: Mean of empty slice
+  sortino = float(np.sqrt(bars_per_year) * np.nanmean(r) / (dn_std + 1e-12))
+   S1 BNBUSDT    15m   $    50   10x  PF=   inf  Sharpe=201.62  DD=   nan%  Final=$       nan  TIM=52.7%  Trades=98773
+   S1 BNBUSDT    15m   $    50   25x  PF=1962.50  Sharpe=199.48  DD=   nan%  Final=$       nan  TIM=52.7%  Trades=98773
+   S1 BNBUSDT    15m   $ 10000   10x  PF=   inf  Sharpe=201.37  DD=   nan%  Final=$       nan  TIM=52.7%  Trades=98773
+   S1 BNBUSDT    15m   $ 10000   25x  PF=1947.61  Sharpe=200.29  DD=   nan%  Final=$       nan  TIM=52.7%  Trades=98773
+   S2 BNBUSDT    15m   $    50   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S2 BNBUSDT    15m   $    50   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S2 BNBUSDT    15m   $ 10000   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S2 BNBUSDT    15m   $ 10000   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+/data/data/com.termux/files/home/cryptostrats/code/engine.py:275: RuntimeWarning: overflow encountered in scalar multiply
+  notional = size * price
+/data/data/com.termux/files/home/cryptostrats/code/engine.py:278: RuntimeWarning: overflow encountered in scalar multiply
+  size = lev * equity[i] / price
+   S3 BNBUSDT    15m   $    50   10x  PF= 26.92  Sharpe= 19.17  DD=   nan%  Final=$       nan  TIM=39.5%  Trades=6416
+   S3 BNBUSDT    15m   $    50   25x  PF= 26.92  Sharpe= 19.17  DD=   nan%  Final=$       nan  TIM=39.5%  Trades=6416
+/data/data/com.termux/files/home/cryptostrats/code/engine.py:255: RuntimeWarning: overflow encountered in scalar add
+  equity[i] += pnl - fee
+/data/data/com.termux/files/home/cryptostrats/code/engine.py:339: RuntimeWarning: invalid value encountered in scalar subtract
+  if peak_eq > 0 and (peak_eq - equity[i]) / peak_eq >= risk.kill_switch_dd:
+/data/data/com.termux/files/home/cryptostrats/code/engine.py:276: RuntimeWarning: invalid value encountered in scalar divide
+  lev = notional / max(equity[i], 1e-9)
+/data/data/com.termux/files/usr/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:1529: RuntimeWarning: invalid value encountered in subtract
+  a = op(a[slice1], a[slice2])
+/data/data/com.termux/files/usr/lib/python3.13/site-packages/numpy/lib/_nanfunctions_impl.py:1845: RuntimeWarning: invalid value encountered in subtract
+  np.subtract(arr, avg, out=arr, casting='unsafe', where=where)
+/data/data/com.termux/files/home/cryptostrats/code/engine.py:179: RuntimeWarning: invalid value encountered in subtract
+  dd = (eq - peak) / peak
+   S3 BNBUSDT    15m   $ 10000   10x  PF=   inf  Sharpe=   nan  DD=   nan%  Final=$       nan  TIM=39.5%  Trades=6413
+   S3 BNBUSDT    15m   $ 10000   25x  PF=   inf  Sharpe=   nan  DD=   nan%  Final=$       nan  TIM=39.5%  Trades=6413
+   S4 BNBUSDT    15m   $    50   10x  PF=  0.89  Sharpe= -0.35  DD=-22.07%  Final=$     41.56  TIM= 0.2%  Trades= 159
+   S4 BNBUSDT    15m   $    50   25x  PF=  0.89  Sharpe= -0.35  DD=-22.07%  Final=$     41.56  TIM= 0.2%  Trades= 159
+   S4 BNBUSDT    15m   $ 10000   10x  PF=  0.89  Sharpe= -0.35  DD=-22.07%  Final=$   8312.18  TIM= 0.2%  Trades= 159
+   S4 BNBUSDT    15m   $ 10000   25x  PF=  0.89  Sharpe= -0.35  DD=-22.07%  Final=$   8312.18  TIM= 0.2%  Trades= 159
+   S5 BNBUSDT    15m   $    50   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S5 BNBUSDT    15m   $    50   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S5 BNBUSDT    15m   $ 10000   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S5 BNBUSDT    15m   $ 10000   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+/data/data/com.termux/files/home/cryptostrats/code/engine.py:182: RuntimeWarning: overflow encountered in scalar power
+  cagr = float((eq[-1] / eq[0]) ** (1 / max(years, 1e-6)) - 1) if eq[0] > 0 else 0.0
+   S1 BNBUSDT    1d    $    50   10x  PF=115.48  Sharpe=166.60  DD=-25.43%  Final=$115767157211632929226317272965431061429354496.00  TIM=57.8%  Trades=1129
+/data/data/com.termux/files/home/cryptostrats/code/engine.py:165: RuntimeWarning: invalid value encountered in divide
+  r = np.diff(eq) / eq[:-1]
+   S1 BNBUSDT    1d    $    50   25x  PF=  4.99  Sharpe= 56.50  DD=-100.00%  Final=$      0.00  TIM=10.9%  Trades=1129
+   S1 BNBUSDT    1d    $ 10000   10x  PF=115.48  Sharpe=166.60  DD=-25.43%  Final=$23153431442326576337883952881365701060596858880.00  TIM=57.8%  Trades=1129
+   S1 BNBUSDT    1d    $ 10000   25x  PF=  4.99  Sharpe= 56.50  DD=-100.00%  Final=$      0.00  TIM=10.9%  Trades=1129
+   S2 BNBUSDT    1d    $    50   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S2 BNBUSDT    1d    $    50   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S2 BNBUSDT    1d    $ 10000   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S2 BNBUSDT    1d    $ 10000   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S3 BNBUSDT    1d    $    50   10x  PF=  1.10  Sharpe=  3.04  DD=-10.99%  Final=$     55.88  TIM=42.1%  Trades=  68
+   S3 BNBUSDT    1d    $    50   25x  PF=  1.10  Sharpe=  3.04  DD=-10.99%  Final=$     55.88  TIM=42.1%  Trades=  68
+   S3 BNBUSDT    1d    $ 10000   10x  PF=  1.10  Sharpe=  3.04  DD=-10.99%  Final=$  11176.37  TIM=42.1%  Trades=  68
+   S3 BNBUSDT    1d    $ 10000   25x  PF=  1.10  Sharpe=  3.04  DD=-10.99%  Final=$  11176.37  TIM=42.1%  Trades=  68
+   S4 BNBUSDT    1d    $    50   10x  PF=  0.94  Sharpe= -2.32  DD=-33.12%  Final=$     40.08  TIM=47.8%  Trades= 287
+   S4 BNBUSDT    1d    $    50   25x  PF=  0.94  Sharpe= -2.32  DD=-33.12%  Final=$     40.08  TIM=47.8%  Trades= 287
+   S4 BNBUSDT    1d    $ 10000   10x  PF=  0.94  Sharpe= -2.32  DD=-33.12%  Final=$   8016.23  TIM=47.8%  Trades= 287
+   S4 BNBUSDT    1d    $ 10000   25x  PF=  0.94  Sharpe= -2.32  DD=-33.12%  Final=$   8016.23  TIM=47.8%  Trades= 287
+   S5 BNBUSDT    1d    $    50   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S5 BNBUSDT    1d    $    50   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S5 BNBUSDT    1d    $ 10000   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S5 BNBUSDT    1d    $ 10000   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S1 BNBUSDT    1h    $    50   10x  PF=5558.41  Sharpe=215.41  DD=   nan%  Final=$       nan  TIM=52.2%  Trades=24429
+   S1 BNBUSDT    1h    $    50   25x  PF=144.04  Sharpe=181.35  DD=   nan%  Final=$       nan  TIM=52.2%  Trades=24429
+   S1 BNBUSDT    1h    $ 10000   10x  PF=5516.41  Sharpe=219.32  DD=   nan%  Final=$       nan  TIM=52.2%  Trades=24429
+   S1 BNBUSDT    1h    $ 10000   25x  PF=142.95  Sharpe=182.88  DD=   nan%  Final=$       nan  TIM=52.2%  Trades=24429
+   S2 BNBUSDT    1h    $    50   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S2 BNBUSDT    1h    $    50   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S2 BNBUSDT    1h    $ 10000   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S2 BNBUSDT    1h    $ 10000   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S3 BNBUSDT    1h    $    50   10x  PF=  6.19  Sharpe=  9.07  DD=-33.32%  Final=$31707093852615091740532801485668352.00  TIM=42.5%  Trades=1549
+   S3 BNBUSDT    1h    $    50   25x  PF=  6.19  Sharpe=  9.07  DD=-33.32%  Final=$31707093852615091740532801485668352.00  TIM=42.5%  Trades=1549
+   S3 BNBUSDT    1h    $ 10000   10x  PF=  6.19  Sharpe=  9.07  DD=-33.32%  Final=$6341418770523047973577542674673565696.00  TIM=42.5%  Trades=1549
+   S3 BNBUSDT    1h    $ 10000   25x  PF=  6.19  Sharpe=  9.07  DD=-33.32%  Final=$6341418770523047973577542674673565696.00  TIM=42.5%  Trades=1549
+   S4 BNBUSDT    1h    $    50   10x  PF=  0.92  Sharpe= -0.75  DD=-33.58%  Final=$     38.82  TIM= 2.5%  Trades= 282
+   S4 BNBUSDT    1h    $    50   25x  PF=  0.92  Sharpe= -0.75  DD=-33.58%  Final=$     38.82  TIM= 2.5%  Trades= 282
+   S4 BNBUSDT    1h    $ 10000   10x  PF=  0.92  Sharpe= -0.75  DD=-33.58%  Final=$   7764.65  TIM= 2.5%  Trades= 282
+   S4 BNBUSDT    1h    $ 10000   25x  PF=  0.92  Sharpe= -0.75  DD=-33.58%  Final=$   7764.65  TIM= 2.5%  Trades= 282
+   S5 BNBUSDT    1h    $    50   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S5 BNBUSDT    1h    $    50   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S5 BNBUSDT    1h    $ 10000   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S5 BNBUSDT    1h    $ 10000   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S1 BNBUSDT    4h    $    50   10x  PF=3551.69  Sharpe=194.38  DD= -4.92%  Final=$84269483294100793614907272337923208555562632564067653298989052155557709604646683127126822461173060511281987365931372486814168746062044036631492717887693134077591981479813238623601518225275229921695762006366594995661857822942114611200.00  TIM=53.9%  Trades=6311
+   S1 BNBUSDT    4h    $    50   25x  PF= 48.32  Sharpe=150.60  DD=-37.92%  Final=$163359215389799686826996077225650565251595535608683817724439539706630426266902915518885172200803326550577836595920123167287647076833607628752776063343987388079336051190728689519510446669824.00  TIM=53.9%  Trades=6311
+   S1 BNBUSDT    4h    $ 10000   10x  PF=3551.69  Sharpe=194.38  DD= -4.92%  Final=$16853896658820041349901295657294924763776272382967960119150849099920672267036585144713040104921959764371556108939525394420298976783801029076772555506914866086905656057265099194757751394666284684318639423282947980467118225528254596382720.00  TIM=53.9%  Trades=6311
+   S1 BNBUSDT    4h    $ 10000   25x  PF= 48.32  Sharpe=150.60  DD=-37.92%  Final=$32671843077959990046774729216395867937356084306588241027865266499447986948811530890885982131448372587508993363952607417761543156804400807591307520006805200703198246941390504141144557006880768.00  TIM=53.9%  Trades=6311
+   S2 BNBUSDT    4h    $    50   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S2 BNBUSDT    4h    $    50   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S2 BNBUSDT    4h    $ 10000   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S2 BNBUSDT    4h    $ 10000   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S3 BNBUSDT    4h    $    50   10x  PF=  1.00  Sharpe=  0.14  DD=-25.67%  Final=$     49.13  TIM=42.9%  Trades= 378
+   S3 BNBUSDT    4h    $    50   25x  PF=  1.00  Sharpe=  0.14  DD=-25.67%  Final=$     49.13  TIM=42.9%  Trades= 378
+   S3 BNBUSDT    4h    $ 10000   10x  PF=  1.00  Sharpe=  0.14  DD=-25.67%  Final=$   9825.73  TIM=42.9%  Trades= 378
+   S3 BNBUSDT    4h    $ 10000   25x  PF=  1.00  Sharpe=  0.14  DD=-25.67%  Final=$   9825.73  TIM=42.9%  Trades= 378
+   S4 BNBUSDT    4h    $    50   10x  PF=  0.88  Sharpe= -2.63  DD=-43.99%  Final=$     30.01  TIM=12.4%  Trades= 360
+   S4 BNBUSDT    4h    $    50   25x  PF=  0.88  Sharpe= -2.63  DD=-43.99%  Final=$     30.01  TIM=12.4%  Trades= 360
+   S4 BNBUSDT    4h    $ 10000   10x  PF=  0.88  Sharpe= -2.63  DD=-43.99%  Final=$   6001.99  TIM=12.4%  Trades= 360
+   S4 BNBUSDT    4h    $ 10000   25x  PF=  0.88  Sharpe= -2.63  DD=-43.99%  Final=$   6001.99  TIM=12.4%  Trades= 360
+   S5 BNBUSDT    4h    $    50   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S5 BNBUSDT    4h    $    50   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S5 BNBUSDT    4h    $ 10000   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S5 BNBUSDT    4h    $ 10000   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S1 BTCUSDT    15m   $    50   10x  PF=   inf  Sharpe=166.47  DD=   nan%  Final=$       nan  TIM=52.4%  Trades=105856
+   S1 BTCUSDT    15m   $    50   25x  PF=4450.77  Sharpe=173.16  DD=   nan%  Final=$       nan  TIM=52.4%  Trades=105856
+   S1 BTCUSDT    15m   $ 10000   10x  PF=   inf  Sharpe=167.04  DD=   nan%  Final=$       nan  TIM=52.4%  Trades=105856
+   S1 BTCUSDT    15m   $ 10000   25x  PF=4417.22  Sharpe=172.55  DD=   nan%  Final=$       nan  TIM=52.4%  Trades=105856
+   S2 BTCUSDT    15m   $    50   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S2 BTCUSDT    15m   $    50   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S2 BTCUSDT    15m   $ 10000   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S2 BTCUSDT    15m   $ 10000   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+/data/data/com.termux/files/home/cryptostrats/code/engine.py:327: RuntimeWarning: overflow encountered in scalar multiply
+  equity[i] = max(equity[i] - 0.005 * abs(pos.size * px), 0.0)
+/data/data/com.termux/files/home/cryptostrats/code/engine.py:252: RuntimeWarning: overflow encountered in scalar multiply
+  notional = pos.size * fill
+   S3 BTCUSDT    15m   $    50   10x  PF=121.79  Sharpe= 32.84  DD=-100.00%  Final=$      0.00  TIM= 4.4%  Trades=13810
+   S3 BTCUSDT    15m   $    50   25x  PF=121.79  Sharpe= 32.84  DD=-100.00%  Final=$      0.00  TIM= 4.4%  Trades=13810
+   S3 BTCUSDT    15m   $ 10000   10x  PF=137.61  Sharpe= 32.82  DD=   nan%  Final=$       nan  TIM=41.6%  Trades=6371
+   S3 BTCUSDT    15m   $ 10000   25x  PF=137.61  Sharpe= 32.82  DD=   nan%  Final=$       nan  TIM=41.6%  Trades=6371
+   S4 BTCUSDT    15m   $    50   10x  PF=  1.06  Sharpe=  0.13  DD=-17.80%  Final=$     51.81  TIM= 0.1%  Trades=  83
+   S4 BTCUSDT    15m   $    50   25x  PF=  1.06  Sharpe=  0.13  DD=-17.80%  Final=$     51.81  TIM= 0.1%  Trades=  83
+   S4 BTCUSDT    15m   $ 10000   10x  PF=  1.06  Sharpe=  0.13  DD=-17.80%  Final=$  10361.89  TIM= 0.1%  Trades=  83
+   S4 BTCUSDT    15m   $ 10000   25x  PF=  1.06  Sharpe=  0.13  DD=-17.80%  Final=$  10361.89  TIM= 0.1%  Trades=  83
+   S5 BTCUSDT    15m   $    50   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S5 BTCUSDT    15m   $    50   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S5 BTCUSDT    15m   $ 10000   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S5 BTCUSDT    15m   $ 10000   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S1 BTCUSDT    1d    $    50   10x  PF=595.85  Sharpe=236.33  DD= -5.68%  Final=$55389479335117055960193059278990942310702410061831995392.00  TIM=68.9%  Trades=1451
+   S1 BTCUSDT    1d    $    50   25x  PF= 13.10  Sharpe=132.80  DD=-43.61%  Final=$15337079647411377722390912543930780878368669696.00  TIM=68.9%  Trades=1451
+   S1 BTCUSDT    1d    $ 10000   10x  PF=595.85  Sharpe=236.33  DD= -5.68%  Final=$11077895867023454748181577735921511774090233278697465446400.00  TIM=68.9%  Trades=1451
+   S1 BTCUSDT    1d    $ 10000   25x  PF= 13.10  Sharpe=132.80  DD=-43.61%  Final=$3067415929482290959109481284055678375584711311360.00  TIM=68.9%  Trades=1451
+   S2 BTCUSDT    1d    $    50   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S2 BTCUSDT    1d    $    50   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S2 BTCUSDT    1d    $ 10000   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S2 BTCUSDT    1d    $ 10000   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S3 BTCUSDT    1d    $    50   10x  PF=  1.06  Sharpe=  1.85  DD=-16.08%  Final=$     52.94  TIM=35.7%  Trades=  67
+   S3 BTCUSDT    1d    $    50   25x  PF=  1.06  Sharpe=  1.85  DD=-16.08%  Final=$     52.94  TIM=35.7%  Trades=  67
+   S3 BTCUSDT    1d    $ 10000   10x  PF=  1.06  Sharpe=  1.85  DD=-16.08%  Final=$  10588.87  TIM=35.7%  Trades=  67
+   S3 BTCUSDT    1d    $ 10000   25x  PF=  1.06  Sharpe=  1.85  DD=-16.08%  Final=$  10588.87  TIM=35.7%  Trades=  67
+   S4 BTCUSDT    1d    $    50   10x  PF=  0.80  Sharpe= -9.17  DD=-47.56%  Final=$     26.82  TIM=54.7%  Trades= 255
+   S4 BTCUSDT    1d    $    50   25x  PF=  0.80  Sharpe= -9.17  DD=-47.56%  Final=$     26.82  TIM=54.7%  Trades= 255
+   S4 BTCUSDT    1d    $ 10000   10x  PF=  0.80  Sharpe= -9.17  DD=-47.56%  Final=$   5364.87  TIM=54.7%  Trades= 255
+   S4 BTCUSDT    1d    $ 10000   25x  PF=  0.80  Sharpe= -9.17  DD=-47.56%  Final=$   5364.87  TIM=54.7%  Trades= 255
+   S5 BTCUSDT    1d    $    50   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S5 BTCUSDT    1d    $    50   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S5 BTCUSDT    1d    $ 10000   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S5 BTCUSDT    1d    $ 10000   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S1 BTCUSDT    1h    $    50   10x  PF=383561.73  Sharpe=216.26  DD=   nan%  Final=$       nan  TIM=53.8%  Trades=27199
+   S1 BTCUSDT    1h    $    50   25x  PF=470.10  Sharpe=196.60  DD=   nan%  Final=$       nan  TIM=53.8%  Trades=27199
+   S1 BTCUSDT    1h    $ 10000   10x  PF=380678.69  Sharpe=215.69  DD=   nan%  Final=$       nan  TIM=53.8%  Trades=27199
+   S1 BTCUSDT    1h    $ 10000   25x  PF=466.53  Sharpe=195.94  DD=   nan%  Final=$       nan  TIM=53.8%  Trades=27199
+   S2 BTCUSDT    1h    $    50   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S2 BTCUSDT    1h    $    50   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S2 BTCUSDT    1h    $ 10000   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S2 BTCUSDT    1h    $ 10000   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S3 BTCUSDT    1h    $    50   10x  PF=  8.67  Sharpe= 10.56  DD=-41.39%  Final=$41859900646639775005367466277402708246155898126336.00  TIM=39.4%  Trades=1684
+   S3 BTCUSDT    1h    $    50   25x  PF=  8.67  Sharpe= 10.56  DD=-41.39%  Final=$41859900646639775005367466277402708246155898126336.00  TIM=39.4%  Trades=1684
+   S3 BTCUSDT    1h    $ 10000   10x  PF=  8.67  Sharpe= 10.56  DD=-41.39%  Final=$8371980129328146077597887337137271571496094924800000.00  TIM=39.4%  Trades=1684
+   S3 BTCUSDT    1h    $ 10000   25x  PF=  8.67  Sharpe= 10.56  DD=-41.39%  Final=$8371980129328146077597887337137271571496094924800000.00  TIM=39.4%  Trades=1684
+   S4 BTCUSDT    1h    $    50   10x  PF=  1.00  Sharpe= -0.01  DD=-19.67%  Final=$     49.14  TIM= 1.1%  Trades= 118
+   S4 BTCUSDT    1h    $    50   25x  PF=  1.00  Sharpe= -0.01  DD=-19.67%  Final=$     49.14  TIM= 1.1%  Trades= 118
+   S4 BTCUSDT    1h    $ 10000   10x  PF=  1.00  Sharpe= -0.01  DD=-19.67%  Final=$   9827.91  TIM= 1.1%  Trades= 118
+   S4 BTCUSDT    1h    $ 10000   25x  PF=  1.00  Sharpe= -0.01  DD=-19.67%  Final=$   9827.91  TIM= 1.1%  Trades= 118
+   S5 BTCUSDT    1h    $    50   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S5 BTCUSDT    1h    $    50   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S5 BTCUSDT    1h    $ 10000   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S5 BTCUSDT    1h    $ 10000   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S1 BTCUSDT    4h    $    50   10x  PF=62941.42  Sharpe=201.97  DD= -0.97%  Final=$1197761747076719593136607998851308143036867944858547622799954888328270518722778149502776345985587224797819744672693975949300256923207475557441812562021119640822213568507315129240430720392277223580229075526596129624612104360042109085260309223350793934995456.00  TIM=54.9%  Trades=6931
+   S1 BTCUSDT    4h    $    50   25x  PF=114.92  Sharpe=173.04  DD=-23.31%  Final=$67542548230044811655730711085860871370266034808591380480676497475540577850266843609860828364259855195227281963181974828836236515077159514640768827845555205347349553566147752604088183283234957674623711313920.00  TIM=54.9%  Trades=6931
+   S1 BTCUSDT    4h    $ 10000   10x  PF=62941.42  Sharpe=201.97  DD= -0.97%  Final=$239552349415343980306455103908913663846002653143344148149005459087804587409940388717899719010214106532811806996415984561961724373898969235959777813008350921525486197761640952228293754583090110499519959789598954667848820128959490147691481191327425730264956928.00  TIM=54.9%  Trades=6931
+   S1 BTCUSDT    4h    $ 10000   25x  PF=114.92  Sharpe=173.04  DD=-23.31%  Final=$13508509646009064201890557562749790496462965488535514727753062904360315533586307441725508504101741616379946588319680648265065750928057636899388872530062595804673440135793222584886225106937830104100066018983936.00  TIM=54.9%  Trades=6931
+   S2 BTCUSDT    4h    $    50   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S2 BTCUSDT    4h    $    50   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S2 BTCUSDT    4h    $ 10000   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S2 BTCUSDT    4h    $ 10000   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S3 BTCUSDT    4h    $    50   10x  PF=  1.03  Sharpe=  0.92  DD=-20.55%  Final=$     56.16  TIM=38.6%  Trades= 400
+   S3 BTCUSDT    4h    $    50   25x  PF=  1.03  Sharpe=  0.92  DD=-20.55%  Final=$     56.16  TIM=38.6%  Trades= 400
+   S3 BTCUSDT    4h    $ 10000   10x  PF=  1.03  Sharpe=  0.92  DD=-20.55%  Final=$  11232.82  TIM=38.6%  Trades= 400
+   S3 BTCUSDT    4h    $ 10000   25x  PF=  1.03  Sharpe=  0.92  DD=-20.55%  Final=$  11232.82  TIM=38.6%  Trades= 400
+   S4 BTCUSDT    4h    $    50   10x  PF=  1.02  Sharpe=  0.33  DD=-21.72%  Final=$     50.94  TIM= 9.6%  Trades= 234
+   S4 BTCUSDT    4h    $    50   25x  PF=  1.02  Sharpe=  0.33  DD=-21.72%  Final=$     50.94  TIM= 9.6%  Trades= 234
+   S4 BTCUSDT    4h    $ 10000   10x  PF=  1.02  Sharpe=  0.33  DD=-21.72%  Final=$  10187.10  TIM= 9.6%  Trades= 234
+   S4 BTCUSDT    4h    $ 10000   25x  PF=  1.02  Sharpe=  0.33  DD=-21.72%  Final=$  10187.10  TIM= 9.6%  Trades= 234
+   S5 BTCUSDT    4h    $    50   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S5 BTCUSDT    4h    $    50   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S5 BTCUSDT    4h    $ 10000   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S5 BTCUSDT    4h    $ 10000   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+/data/data/com.termux/files/home/cryptostrats/code/engine.py:282: RuntimeWarning: overflow encountered in scalar divide
+  size = leverage * equity[i] * fixed_frac_equity / price
+/data/data/com.termux/files/home/cryptostrats/code/engine.py:287: RuntimeWarning: overflow encountered in scalar divide
+  size = max_notional / price
+   S1 DOGEUSDT   15m   $    50   10x  PF=11815.07  Sharpe=178.84  DD=   nan%  Final=$       nan  TIM=48.3%  Trades=83404
+   S1 DOGEUSDT   15m   $    50   25x  PF= 62.20  Sharpe=141.90  DD=   nan%  Final=$       nan  TIM=48.3%  Trades=83404
+   S1 DOGEUSDT   15m   $ 10000   10x  PF=11727.08  Sharpe=178.20  DD=   nan%  Final=$       nan  TIM=48.3%  Trades=83404
+   S1 DOGEUSDT   15m   $ 10000   25x  PF= 61.84  Sharpe=142.91  DD=   nan%  Final=$       nan  TIM=48.3%  Trades=83404
+   S2 DOGEUSDT   15m   $    50   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S2 DOGEUSDT   15m   $    50   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S2 DOGEUSDT   15m   $ 10000   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S2 DOGEUSDT   15m   $ 10000   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+/data/data/com.termux/files/home/cryptostrats/code/engine.py:274: RuntimeWarning: overflow encountered in scalar divide
+  size = dollar_risk / max(stop_distance, 1e-9)
+/data/data/com.termux/files/home/cryptostrats/code/engine.py:278: RuntimeWarning: overflow encountered in scalar divide
+  size = lev * equity[i] / price
+   S3 DOGEUSDT   15m   $    50   10x  PF= 25.01  Sharpe= 18.27  DD=   nan%  Final=$       nan  TIM=41.8%  Trades=5597
+   S3 DOGEUSDT   15m   $    50   25x  PF= 25.01  Sharpe= 18.27  DD=   nan%  Final=$       nan  TIM=41.8%  Trades=5597
+/data/data/com.termux/files/home/cryptostrats/code/engine.py:298: RuntimeWarning: invalid value encountered in scalar multiply
+  pnl = pos.side * pos.size * (close[i] - close[i - 1])
+   S3 DOGEUSDT   15m   $ 10000   10x  PF= 24.83  Sharpe= 18.22  DD=   nan%  Final=$       nan  TIM=41.8%  Trades=5594
+   S3 DOGEUSDT   15m   $ 10000   25x  PF= 24.83  Sharpe= 18.22  DD=   nan%  Final=$       nan  TIM=41.8%  Trades=5594
+   S4 DOGEUSDT   15m   $    50   10x  PF=  1.00  Sharpe=  0.01  DD=-39.00%  Final=$     46.23  TIM= 1.4%  Trades= 636
+   S4 DOGEUSDT   15m   $    50   25x  PF=  1.00  Sharpe=  0.01  DD=-39.00%  Final=$     46.23  TIM= 1.4%  Trades= 636
+   S4 DOGEUSDT   15m   $ 10000   10x  PF=  1.00  Sharpe=  0.01  DD=-39.00%  Final=$   9245.99  TIM= 1.4%  Trades= 636
+   S4 DOGEUSDT   15m   $ 10000   25x  PF=  1.00  Sharpe=  0.01  DD=-39.00%  Final=$   9245.99  TIM= 1.4%  Trades= 636
+   S5 DOGEUSDT   15m   $    50   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S5 DOGEUSDT   15m   $    50   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S5 DOGEUSDT   15m   $ 10000   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S5 DOGEUSDT   15m   $ 10000   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S1 DOGEUSDT   1d    $    50   10x  PF= 47.95  Sharpe=135.84  DD=-27.58%  Final=$604207321880969847537826996666394214400.00  TIM=55.7%  Trades=1003
+   S1 DOGEUSDT   1d    $    50   25x  PF=  3.31  Sharpe= 28.05  DD=-100.00%  Final=$      0.00  TIM= 3.4%  Trades=1003
+   S1 DOGEUSDT   1d    $ 10000   10x  PF= 47.95  Sharpe=135.84  DD=-27.58%  Final=$120841464376194056550224411586579421724672.00  TIM=55.7%  Trades=1003
+   S1 DOGEUSDT   1d    $ 10000   25x  PF=  3.31  Sharpe= 28.05  DD=-100.00%  Final=$      0.00  TIM= 3.4%  Trades=1003
+   S2 DOGEUSDT   1d    $    50   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S2 DOGEUSDT   1d    $    50   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S2 DOGEUSDT   1d    $ 10000   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S2 DOGEUSDT   1d    $ 10000   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S3 DOGEUSDT   1d    $    50   10x  PF=  0.95  Sharpe= -0.95  DD=-43.18%  Final=$     42.18  TIM=38.9%  Trades=  58
+   S3 DOGEUSDT   1d    $    50   25x  PF=  0.95  Sharpe= -0.95  DD=-43.18%  Final=$     42.18  TIM=38.9%  Trades=  58
+   S3 DOGEUSDT   1d    $ 10000   10x  PF=  0.95  Sharpe= -0.95  DD=-43.18%  Final=$   8436.65  TIM=38.9%  Trades=  58
+   S3 DOGEUSDT   1d    $ 10000   25x  PF=  0.95  Sharpe= -0.95  DD=-43.18%  Final=$   8436.65  TIM=38.9%  Trades=  58
+   S4 DOGEUSDT   1d    $    50   10x  PF=  1.01  Sharpe=  0.26  DD=-40.89%  Final=$     44.09  TIM=63.6%  Trades= 354
+   S4 DOGEUSDT   1d    $    50   25x  PF=  1.01  Sharpe=  0.26  DD=-40.89%  Final=$     44.09  TIM=63.6%  Trades= 354
+   S4 DOGEUSDT   1d    $ 10000   10x  PF=  1.01  Sharpe=  0.26  DD=-40.89%  Final=$   8817.73  TIM=63.6%  Trades= 354
+   S4 DOGEUSDT   1d    $ 10000   25x  PF=  1.01  Sharpe=  0.26  DD=-40.89%  Final=$   8817.73  TIM=63.6%  Trades= 354
+   S5 DOGEUSDT   1d    $    50   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S5 DOGEUSDT   1d    $    50   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S5 DOGEUSDT   1d    $ 10000   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S5 DOGEUSDT   1d    $ 10000   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S1 DOGEUSDT   1h    $    50   10x  PF=501.12  Sharpe=161.85  DD=   nan%  Final=$       nan  TIM=47.5%  Trades=20539
+   S1 DOGEUSDT   1h    $    50   25x  PF= 28.47  Sharpe=105.58  DD=-100.00%  Final=$      0.00  TIM= 5.4%  Trades=20539
+   S1 DOGEUSDT   1h    $ 10000   10x  PF=497.37  Sharpe=161.54  DD=   nan%  Final=$       nan  TIM=47.5%  Trades=20539
+   S1 DOGEUSDT   1h    $ 10000   25x  PF= 28.47  Sharpe=105.58  DD=-100.00%  Final=$      0.00  TIM= 5.4%  Trades=20539
+   S2 DOGEUSDT   1h    $    50   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S2 DOGEUSDT   1h    $    50   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S2 DOGEUSDT   1h    $ 10000   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S2 DOGEUSDT   1h    $ 10000   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S3 DOGEUSDT   1h    $    50   10x  PF=  1.17  Sharpe=  1.59  DD=-31.56%  Final=$    415.31  TIM=45.1%  Trades=1216
+   S3 DOGEUSDT   1h    $    50   25x  PF=  1.17  Sharpe=  1.59  DD=-31.56%  Final=$    415.31  TIM=45.1%  Trades=1216
+   S3 DOGEUSDT   1h    $ 10000   10x  PF=  1.17  Sharpe=  1.59  DD=-31.56%  Final=$  83062.98  TIM=45.1%  Trades=1216
+   S3 DOGEUSDT   1h    $ 10000   25x  PF=  1.17  Sharpe=  1.59  DD=-31.56%  Final=$  83062.98  TIM=45.1%  Trades=1216
+   S4 DOGEUSDT   1h    $    50   10x  PF=  1.07  Sharpe=  0.91  DD=-26.19%  Final=$     70.69  TIM= 5.9%  Trades= 674
+   S4 DOGEUSDT   1h    $    50   25x  PF=  1.07  Sharpe=  0.91  DD=-26.19%  Final=$     70.69  TIM= 5.9%  Trades= 674
+   S4 DOGEUSDT   1h    $ 10000   10x  PF=  1.07  Sharpe=  0.91  DD=-26.19%  Final=$  14138.35  TIM= 5.9%  Trades= 674
+   S4 DOGEUSDT   1h    $ 10000   25x  PF=  1.07  Sharpe=  0.91  DD=-26.19%  Final=$  14138.35  TIM= 5.9%  Trades= 674
+   S5 DOGEUSDT   1h    $    50   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S5 DOGEUSDT   1h    $    50   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S5 DOGEUSDT   1h    $ 10000   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S5 DOGEUSDT   1h    $ 10000   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S1 DOGEUSDT   4h    $    50   10x  PF=243.17  Sharpe=154.42  DD=-28.73%  Final=$61271544421256148286762520471094938327932452327736572365891671467804733633030795911853776873380766308593363881804187813270135240261219554370756380947831912479898604872962352814844085796864000.00  TIM=47.6%  Trades=5141
+   S1 DOGEUSDT   4h    $    50   25x  PF= 11.65  Sharpe= 55.82  DD=-100.00%  Final=$      0.00  TIM= 5.4%  Trades=5141
+   S1 DOGEUSDT   4h    $ 10000   10x  PF=243.17  Sharpe=154.42  DD=-28.73%  Final=$12254308884251244283483125607728713867463573483403544390705794742824311884639044291941059274544650245549365934029546067501924496942659882756473944953605935136789149080146848479426894944844906496.00  TIM=47.6%  Trades=5141
+   S1 DOGEUSDT   4h    $ 10000   25x  PF= 11.65  Sharpe= 55.82  DD=-100.00%  Final=$      0.00  TIM= 5.4%  Trades=5141
+   S2 DOGEUSDT   4h    $    50   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S2 DOGEUSDT   4h    $    50   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S2 DOGEUSDT   4h    $ 10000   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S2 DOGEUSDT   4h    $ 10000   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S3 DOGEUSDT   4h    $    50   10x  PF=  1.05  Sharpe=  1.51  DD=-27.53%  Final=$     61.92  TIM=46.4%  Trades= 322
+   S3 DOGEUSDT   4h    $    50   25x  PF=  1.05  Sharpe=  1.51  DD=-27.53%  Final=$     61.92  TIM=46.4%  Trades= 322
+   S3 DOGEUSDT   4h    $ 10000   10x  PF=  1.05  Sharpe=  1.51  DD=-27.53%  Final=$  12384.78  TIM=46.4%  Trades= 322
+   S3 DOGEUSDT   4h    $ 10000   25x  PF=  1.05  Sharpe=  1.51  DD=-27.53%  Final=$  12384.78  TIM=46.4%  Trades= 322
+   S4 DOGEUSDT   4h    $    50   10x  PF=  0.94  Sharpe= -1.59  DD=-56.42%  Final=$     28.83  TIM=22.5%  Trades= 629
+   S4 DOGEUSDT   4h    $    50   25x  PF=  0.94  Sharpe= -1.59  DD=-56.42%  Final=$     28.83  TIM=22.5%  Trades= 629
+   S4 DOGEUSDT   4h    $ 10000   10x  PF=  0.94  Sharpe= -1.59  DD=-56.42%  Final=$   5765.13  TIM=22.5%  Trades= 629
+   S4 DOGEUSDT   4h    $ 10000   25x  PF=  0.94  Sharpe= -1.59  DD=-56.42%  Final=$   5765.13  TIM=22.5%  Trades= 629
+   S5 DOGEUSDT   4h    $    50   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S5 DOGEUSDT   4h    $    50   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S5 DOGEUSDT   4h    $ 10000   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S5 DOGEUSDT   4h    $ 10000   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S1 ETHUSDT    15m   $    50   10x  PF=   inf  Sharpe=211.33  DD=   nan%  Final=$       nan  TIM=52.8%  Trades=102653
+   S1 ETHUSDT    15m   $    50   25x  PF=3116.61  Sharpe=208.69  DD=   nan%  Final=$       nan  TIM=52.8%  Trades=102653
+   S1 ETHUSDT    15m   $ 10000   10x  PF=   inf  Sharpe=210.53  DD=   nan%  Final=$       nan  TIM=52.8%  Trades=102653
+   S1 ETHUSDT    15m   $ 10000   25x  PF=3093.18  Sharpe=207.91  DD=   nan%  Final=$       nan  TIM=52.8%  Trades=102653
+   S2 ETHUSDT    15m   $    50   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S2 ETHUSDT    15m   $    50   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S2 ETHUSDT    15m   $ 10000   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S2 ETHUSDT    15m   $ 10000   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S3 ETHUSDT    15m   $    50   10x  PF=   inf  Sharpe=   nan  DD=   nan%  Final=$       nan  TIM=40.3%  Trades=6463
+   S3 ETHUSDT    15m   $    50   25x  PF=   inf  Sharpe=   nan  DD=   nan%  Final=$       nan  TIM=40.3%  Trades=6463
+   S3 ETHUSDT    15m   $ 10000   10x  PF= 23.79  Sharpe= 18.09  DD=-100.00%  Final=$      0.00  TIM=21.1%  Trades=10265
+   S3 ETHUSDT    15m   $ 10000   25x  PF= 23.79  Sharpe= 18.09  DD=-100.00%  Final=$      0.00  TIM=21.1%  Trades=10265
+   S4 ETHUSDT    15m   $    50   10x  PF=  1.10  Sharpe=  0.22  DD=-21.94%  Final=$     54.62  TIM= 0.2%  Trades= 115
+   S4 ETHUSDT    15m   $    50   25x  PF=  1.10  Sharpe=  0.22  DD=-21.94%  Final=$     54.62  TIM= 0.2%  Trades= 115
+   S4 ETHUSDT    15m   $ 10000   10x  PF=  1.10  Sharpe=  0.22  DD=-21.94%  Final=$  10923.54  TIM= 0.2%  Trades= 115
+   S4 ETHUSDT    15m   $ 10000   25x  PF=  1.10  Sharpe=  0.22  DD=-21.94%  Final=$  10923.54  TIM= 0.2%  Trades= 115
+   S5 ETHUSDT    15m   $    50   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S5 ETHUSDT    15m   $    50   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S5 ETHUSDT    15m   $ 10000   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S5 ETHUSDT    15m   $ 10000   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S1 ETHUSDT    1d    $    50   10x  PF=159.07  Sharpe=195.36  DD=-18.88%  Final=$13058565510638239105544863616882607785978592493568.00  TIM=63.0%  Trades=1278
+   S1 ETHUSDT    1d    $    50   25x  PF=  7.33  Sharpe=100.10  DD=-73.82%  Final=$4987517848910926360828607714140434202624.00  TIM=63.0%  Trades=1278
+   S1 ETHUSDT    1d    $ 10000   10x  PF=159.07  Sharpe=195.36  DD=-18.88%  Final=$2611713102127660033391183997291103860923084824379392.00  TIM=63.0%  Trades=1278
+   S1 ETHUSDT    1d    $ 10000   25x  PF=  7.33  Sharpe=100.10  DD=-73.82%  Final=$997503569782185320522754327413253828771840.00  TIM=63.0%  Trades=1278
+   S2 ETHUSDT    1d    $    50   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S2 ETHUSDT    1d    $    50   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S2 ETHUSDT    1d    $ 10000   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S2 ETHUSDT    1d    $ 10000   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S3 ETHUSDT    1d    $    50   10x  PF=  0.88  Sharpe= -3.87  DD=-28.73%  Final=$     40.38  TIM=36.6%  Trades=  68
+   S3 ETHUSDT    1d    $    50   25x  PF=  0.88  Sharpe= -3.87  DD=-28.73%  Final=$     40.38  TIM=36.6%  Trades=  68
+   S3 ETHUSDT    1d    $ 10000   10x  PF=  0.88  Sharpe= -3.87  DD=-28.73%  Final=$   8075.04  TIM=36.6%  Trades=  68
+   S3 ETHUSDT    1d    $ 10000   25x  PF=  0.88  Sharpe= -3.87  DD=-28.73%  Final=$   8075.04  TIM=36.6%  Trades=  68
+   S4 ETHUSDT    1d    $    50   10x  PF=  1.02  Sharpe=  1.10  DD=-18.74%  Final=$     51.71  TIM=58.0%  Trades= 345
+   S4 ETHUSDT    1d    $    50   25x  PF=  1.02  Sharpe=  1.10  DD=-18.74%  Final=$     51.71  TIM=58.0%  Trades= 345
+   S4 ETHUSDT    1d    $ 10000   10x  PF=  1.02  Sharpe=  1.10  DD=-18.74%  Final=$  10342.67  TIM=58.0%  Trades= 345
+   S4 ETHUSDT    1d    $ 10000   25x  PF=  1.02  Sharpe=  1.10  DD=-18.74%  Final=$  10342.67  TIM=58.0%  Trades= 345
+   S5 ETHUSDT    1d    $    50   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S5 ETHUSDT    1d    $    50   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S5 ETHUSDT    1d    $ 10000   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S5 ETHUSDT    1d    $ 10000   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S1 ETHUSDT    1h    $    50   10x  PF=80899.70  Sharpe=225.61  DD=   nan%  Final=$       nan  TIM=53.6%  Trades=26044
+   S1 ETHUSDT    1h    $    50   25x  PF=250.31  Sharpe=206.03  DD=   nan%  Final=$       nan  TIM=53.6%  Trades=26044
+   S1 ETHUSDT    1h    $ 10000   10x  PF=80290.97  Sharpe=230.68  DD=   nan%  Final=$       nan  TIM=53.6%  Trades=26044
+   S1 ETHUSDT    1h    $ 10000   25x  PF=248.45  Sharpe=205.64  DD=   nan%  Final=$       nan  TIM=53.6%  Trades=26044
+   S2 ETHUSDT    1h    $    50   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S2 ETHUSDT    1h    $    50   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S2 ETHUSDT    1h    $ 10000   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S2 ETHUSDT    1h    $ 10000   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S3 ETHUSDT    1h    $    50   10x  PF=  3.52  Sharpe=  6.12  DD=-53.03%  Final=$230343908667413536.00  TIM=40.5%  Trades=1536
+   S3 ETHUSDT    1h    $    50   25x  PF=  3.52  Sharpe=  6.12  DD=-53.03%  Final=$230343908667413536.00  TIM=40.5%  Trades=1536
+   S3 ETHUSDT    1h    $ 10000   10x  PF=  3.52  Sharpe=  6.12  DD=-53.03%  Final=$46068781733482569728.00  TIM=40.5%  Trades=1536
+   S3 ETHUSDT    1h    $ 10000   25x  PF=  3.52  Sharpe=  6.12  DD=-53.03%  Final=$46068781733482569728.00  TIM=40.5%  Trades=1536
+   S4 ETHUSDT    1h    $    50   10x  PF=  0.76  Sharpe= -2.38  DD=-51.88%  Final=$     25.01  TIM= 2.2%  Trades= 232
+   S4 ETHUSDT    1h    $    50   25x  PF=  0.76  Sharpe= -2.38  DD=-51.88%  Final=$     25.01  TIM= 2.2%  Trades= 232
+   S4 ETHUSDT    1h    $ 10000   10x  PF=  0.76  Sharpe= -2.38  DD=-51.88%  Final=$   5001.53  TIM= 2.2%  Trades= 232
+   S4 ETHUSDT    1h    $ 10000   25x  PF=  0.76  Sharpe= -2.38  DD=-51.88%  Final=$   5001.53  TIM= 2.2%  Trades= 232
+   S5 ETHUSDT    1h    $    50   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S5 ETHUSDT    1h    $    50   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S5 ETHUSDT    1h    $ 10000   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S5 ETHUSDT    1h    $ 10000   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S1 ETHUSDT    4h    $    50   10x  PF=8272.15  Sharpe=197.73  DD= -3.40%  Final=$46696267814091437633788317406021006618055383176527536165816599153896056283837139920548863657424143047813785882367958717451878866176420410523923633913997589574649369340774450497357417060453553941391321563701836014506228640345484260162107227504640.00  TIM=54.5%  Trades=6628
+   S1 ETHUSDT    4h    $    50   25x  PF= 55.34  Sharpe=156.87  DD=-30.66%  Final=$1174413810548596490879233153885749142521966264198720381098755076360653496760410369999079471131252993602113512238146886679718555658102996410852024341811509909643710540313139673572172141459900282699776.00  TIM=54.5%  Trades=6628
+   S1 ETHUSDT    4h    $ 10000   10x  PF=8272.15  Sharpe=197.73  DD= -3.40%  Final=$9339253562818274136289117387589635663662988646220968142521422199270940182443600009420305811484184005736481029397719420533698510479777678874906846292525391707952126637967564461047315232260275417240175740203780585007877682264553875581617331337428992.00  TIM=54.5%  Trades=6628
+   S1 ETHUSDT    4h    $ 10000   25x  PF= 55.34  Sharpe=156.87  DD=-30.66%  Final=$234882762109720603713032974390678407512204958807630052359634388316597923585773770591766032201063251581853270381213551465915588325520095004062416818716696450528849916334339012651698141688512436527693824.00  TIM=54.5%  Trades=6628
+   S2 ETHUSDT    4h    $    50   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S2 ETHUSDT    4h    $    50   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S2 ETHUSDT    4h    $ 10000   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S2 ETHUSDT    4h    $ 10000   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S3 ETHUSDT    4h    $    50   10x  PF=  1.02  Sharpe=  0.81  DD=-26.25%  Final=$     54.94  TIM=41.8%  Trades= 409
+   S3 ETHUSDT    4h    $    50   25x  PF=  1.02  Sharpe=  0.81  DD=-26.25%  Final=$     54.94  TIM=41.8%  Trades= 409
+   S3 ETHUSDT    4h    $ 10000   10x  PF=  1.02  Sharpe=  0.81  DD=-26.25%  Final=$  10988.95  TIM=41.8%  Trades= 409
+   S3 ETHUSDT    4h    $ 10000   25x  PF=  1.02  Sharpe=  0.81  DD=-26.25%  Final=$  10988.95  TIM=41.8%  Trades= 409
+   S4 ETHUSDT    4h    $    50   10x  PF=  0.90  Sharpe= -2.52  DD=-48.31%  Final=$     30.12  TIM=14.9%  Trades= 399
+   S4 ETHUSDT    4h    $    50   25x  PF=  0.90  Sharpe= -2.52  DD=-48.31%  Final=$     30.12  TIM=14.9%  Trades= 399
+   S4 ETHUSDT    4h    $ 10000   10x  PF=  0.90  Sharpe= -2.52  DD=-48.31%  Final=$   6024.51  TIM=14.9%  Trades= 399
+   S4 ETHUSDT    4h    $ 10000   25x  PF=  0.90  Sharpe= -2.52  DD=-48.31%  Final=$   6024.51  TIM=14.9%  Trades= 399
+   S5 ETHUSDT    4h    $    50   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S5 ETHUSDT    4h    $    50   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S5 ETHUSDT    4h    $ 10000   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S5 ETHUSDT    4h    $ 10000   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S1 SOLUSDT    15m   $    50   10x  PF=   inf  Sharpe=182.67  DD=   nan%  Final=$       nan  TIM=49.8%  Trades=82996
+   S1 SOLUSDT    15m   $    50   25x  PF=330.01  Sharpe=173.00  DD=   nan%  Final=$       nan  TIM=49.8%  Trades=82996
+   S1 SOLUSDT    15m   $ 10000   10x  PF=   inf  Sharpe=181.97  DD=   nan%  Final=$       nan  TIM=49.8%  Trades=82996
+   S1 SOLUSDT    15m   $ 10000   25x  PF=327.51  Sharpe=172.36  DD=   nan%  Final=$       nan  TIM=49.8%  Trades=82996
+   S2 SOLUSDT    15m   $    50   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S2 SOLUSDT    15m   $    50   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S2 SOLUSDT    15m   $ 10000   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S2 SOLUSDT    15m   $ 10000   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S3 SOLUSDT    15m   $    50   10x  PF= 10.63  Sharpe= 12.26  DD=-70.76%  Final=$5560571170056379631607428196204725178709078922938277738919450504130060204341227326483121732212899437878095605334648138933919685677802619123396689145057811486867168851035079112836063285773545893783882914425181569024.00  TIM=40.6%  Trades=5662
+   S3 SOLUSDT    15m   $    50   25x  PF= 10.63  Sharpe= 12.26  DD=-70.76%  Final=$5560571170056379631607428196204725178709078922938277738919450504130060204341227326483121732212899437878095605334648138933919685677802619123396689145057811486867168851035079112836063285773545893783882914425181569024.00  TIM=40.6%  Trades=5662
+   S3 SOLUSDT    15m   $ 10000   10x  PF= 10.63  Sharpe= 12.26  DD=-70.76%  Final=$1112114234011266425166939774512351502117892753673344433377327320527380195591601398878413892664466811187091489777800299727562067901080652762218923373962611228189198135972653006767407280444197106730397010663881482174464.00  TIM=40.6%  Trades=5662
+   S3 SOLUSDT    15m   $ 10000   25x  PF= 10.63  Sharpe= 12.26  DD=-70.76%  Final=$1112114234011266425166939774512351502117892753673344433377327320527380195591601398878413892664466811187091489777800299727562067901080652762218923373962611228189198135972653006767407280444197106730397010663881482174464.00  TIM=40.6%  Trades=5662
+   S4 SOLUSDT    15m   $    50   10x  PF=  1.04  Sharpe=  0.24  DD=-27.60%  Final=$     56.14  TIM= 0.9%  Trades= 387
+   S4 SOLUSDT    15m   $    50   25x  PF=  1.04  Sharpe=  0.24  DD=-27.60%  Final=$     56.14  TIM= 0.9%  Trades= 387
+   S4 SOLUSDT    15m   $ 10000   10x  PF=  1.04  Sharpe=  0.24  DD=-27.60%  Final=$  11228.04  TIM= 0.9%  Trades= 387
+   S4 SOLUSDT    15m   $ 10000   25x  PF=  1.04  Sharpe=  0.24  DD=-27.60%  Final=$  11228.04  TIM= 0.9%  Trades= 387
+   S5 SOLUSDT    15m   $    50   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S5 SOLUSDT    15m   $    50   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S5 SOLUSDT    15m   $ 10000   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S5 SOLUSDT    15m   $ 10000   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S1 SOLUSDT    1d    $    50   10x  PF=108.15  Sharpe=157.41  DD=-15.79%  Final=$66984447269686061393565444414682169344.00  TIM=55.7%  Trades= 966
+   S1 SOLUSDT    1d    $    50   25x  PF=  5.23  Sharpe= 76.90  DD=-57.12%  Final=$2632695405450783101701553389568.00  TIM=55.7%  Trades= 966
+   S1 SOLUSDT    1d    $ 10000   10x  PF=108.15  Sharpe=157.41  DD=-15.79%  Final=$13396889453937113524585199112915725058048.00  TIM=55.7%  Trades= 966
+   S1 SOLUSDT    1d    $ 10000   25x  PF=  5.23  Sharpe= 76.90  DD=-57.12%  Final=$526539081090153945202132019838976.00  TIM=55.7%  Trades= 966
+   S2 SOLUSDT    1d    $    50   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S2 SOLUSDT    1d    $    50   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S2 SOLUSDT    1d    $ 10000   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S2 SOLUSDT    1d    $ 10000   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S3 SOLUSDT    1d    $    50   10x  PF=  0.91  Sharpe= -3.38  DD=-28.39%  Final=$     40.75  TIM=41.9%  Trades=  55
+   S3 SOLUSDT    1d    $    50   25x  PF=  0.91  Sharpe= -3.38  DD=-28.39%  Final=$     40.75  TIM=41.9%  Trades=  55
+   S3 SOLUSDT    1d    $ 10000   10x  PF=  0.91  Sharpe= -3.38  DD=-28.39%  Final=$   8149.17  TIM=41.9%  Trades=  55
+   S3 SOLUSDT    1d    $ 10000   25x  PF=  0.91  Sharpe= -3.38  DD=-28.39%  Final=$   8149.17  TIM=41.9%  Trades=  55
+   S4 SOLUSDT    1d    $    50   10x  PF=  0.85  Sharpe= -7.81  DD=-62.43%  Final=$     21.83  TIM=68.1%  Trades= 402
+   S4 SOLUSDT    1d    $    50   25x  PF=  0.85  Sharpe= -7.81  DD=-62.43%  Final=$     21.83  TIM=68.1%  Trades= 402
+   S4 SOLUSDT    1d    $ 10000   10x  PF=  0.85  Sharpe= -7.81  DD=-62.43%  Final=$   4366.75  TIM=68.1%  Trades= 402
+   S4 SOLUSDT    1d    $ 10000   25x  PF=  0.85  Sharpe= -7.81  DD=-62.43%  Final=$   4366.75  TIM=68.1%  Trades= 402
+   S5 SOLUSDT    1d    $    50   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S5 SOLUSDT    1d    $    50   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S5 SOLUSDT    1d    $ 10000   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S5 SOLUSDT    1d    $ 10000   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S1 SOLUSDT    1h    $    50   10x  PF=5089.83  Sharpe=182.84  DD=   nan%  Final=$       nan  TIM=50.9%  Trades=21187
+   S1 SOLUSDT    1h    $    50   25x  PF= 62.99  Sharpe=143.94  DD=   nan%  Final=$       nan  TIM=50.9%  Trades=21187
+   S1 SOLUSDT    1h    $ 10000   10x  PF=5051.06  Sharpe=182.24  DD=   nan%  Final=$       nan  TIM=50.9%  Trades=21187
+   S1 SOLUSDT    1h    $ 10000   25x  PF= 62.77  Sharpe=143.81  DD=   nan%  Final=$       nan  TIM=50.9%  Trades=21187
+   S2 SOLUSDT    1h    $    50   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S2 SOLUSDT    1h    $    50   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S2 SOLUSDT    1h    $ 10000   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S2 SOLUSDT    1h    $ 10000   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S3 SOLUSDT    1h    $    50   10x  PF=  1.07  Sharpe=  1.13  DD=-34.30%  Final=$    127.97  TIM=42.0%  Trades=1386
+   S3 SOLUSDT    1h    $    50   25x  PF=  1.07  Sharpe=  1.13  DD=-34.30%  Final=$    127.97  TIM=42.0%  Trades=1386
+   S3 SOLUSDT    1h    $ 10000   10x  PF=  1.07  Sharpe=  1.13  DD=-34.30%  Final=$  25593.93  TIM=42.0%  Trades=1386
+   S3 SOLUSDT    1h    $ 10000   25x  PF=  1.07  Sharpe=  1.13  DD=-34.30%  Final=$  25593.93  TIM=42.0%  Trades=1386
+   S4 SOLUSDT    1h    $    50   10x  PF=  0.94  Sharpe= -0.95  DD=-55.14%  Final=$     30.92  TIM= 6.2%  Trades= 633
+   S4 SOLUSDT    1h    $    50   25x  PF=  0.94  Sharpe= -0.95  DD=-55.14%  Final=$     30.92  TIM= 6.2%  Trades= 633
+   S4 SOLUSDT    1h    $ 10000   10x  PF=  0.94  Sharpe= -0.95  DD=-55.14%  Final=$   6183.82  TIM= 6.2%  Trades= 633
+   S4 SOLUSDT    1h    $ 10000   25x  PF=  0.94  Sharpe= -0.95  DD=-55.14%  Final=$   6183.82  TIM= 6.2%  Trades= 633
+   S5 SOLUSDT    1h    $    50   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S5 SOLUSDT    1h    $    50   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S5 SOLUSDT    1h    $ 10000   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S5 SOLUSDT    1h    $ 10000   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S1 SOLUSDT    4h    $    50   10x  PF=750.12  Sharpe=174.44  DD= -8.21%  Final=$16262245797986989575103937765463836725109580859616320600862183002103096533013909168986293019757158283041110716068888213088633260673954774554589024022629933446590812907118837574649986289797536153600.00  TIM=50.8%  Trades=5285
+   S1 SOLUSDT    4h    $    50   25x  PF= 18.73  Sharpe=114.70  DD=-56.05%  Final=$352055510811722568585418161831250363300618232053724487682036049021230204955390474158166109826299697226685764652832949183039457037105205926328792202714504232960.00  TIM=50.8%  Trades=5285
+   S1 SOLUSDT    4h    $ 10000   10x  PF=750.12  Sharpe=174.44  DD= -8.21%  Final=$3252449159597347622892092715458110174638608235050113849324101822085391359235945983085184279504697292158788904315790869659340923169226064281686770813809255100395173120183880333406540031664080163962880.00  TIM=50.8%  Trades=5285
+   S1 SOLUSDT    4h    $ 10000   25x  PF= 18.73  Sharpe=114.70  DD=-56.05%  Final=$70411102162344796235327435963547012694672942692295567784539120984135193744782940927775585154048560333039480176589979800945157894720413223307557416132721065852928.00  TIM=50.8%  Trades=5285
+   S2 SOLUSDT    4h    $    50   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S2 SOLUSDT    4h    $    50   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S2 SOLUSDT    4h    $ 10000   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S2 SOLUSDT    4h    $ 10000   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S3 SOLUSDT    4h    $    50   10x  PF=  1.09  Sharpe=  2.93  DD=-20.87%  Final=$     75.73  TIM=41.5%  Trades= 330
+   S3 SOLUSDT    4h    $    50   25x  PF=  1.09  Sharpe=  2.93  DD=-20.87%  Final=$     75.73  TIM=41.5%  Trades= 330
+   S3 SOLUSDT    4h    $ 10000   10x  PF=  1.09  Sharpe=  2.93  DD=-20.87%  Final=$  15146.89  TIM=41.5%  Trades= 330
+   S3 SOLUSDT    4h    $ 10000   25x  PF=  1.09  Sharpe=  2.93  DD=-20.87%  Final=$  15146.89  TIM=41.5%  Trades= 330
+   S4 SOLUSDT    4h    $    50   10x  PF=  0.92  Sharpe= -2.98  DD=-62.72%  Final=$     22.20  TIM=32.1%  Trades= 795
+   S4 SOLUSDT    4h    $    50   25x  PF=  0.92  Sharpe= -2.98  DD=-62.72%  Final=$     22.20  TIM=32.1%  Trades= 795
+   S4 SOLUSDT    4h    $ 10000   10x  PF=  0.92  Sharpe= -2.98  DD=-62.72%  Final=$   4439.41  TIM=32.1%  Trades= 795
+   S4 SOLUSDT    4h    $ 10000   25x  PF=  0.92  Sharpe= -2.98  DD=-62.72%  Final=$   4439.41  TIM=32.1%  Trades= 795
+   S5 SOLUSDT    4h    $    50   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S5 SOLUSDT    4h    $    50   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S5 SOLUSDT    4h    $ 10000   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S5 SOLUSDT    4h    $ 10000   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S1 XRPUSDT    15m   $    50   10x  PF=   inf  Sharpe=193.67  DD=   nan%  Final=$       nan  TIM=49.1%  Trades=93547
+   S1 XRPUSDT    15m   $    50   25x  PF=2719.56  Sharpe=192.61  DD=   nan%  Final=$       nan  TIM=49.1%  Trades=93547
+   S1 XRPUSDT    15m   $ 10000   10x  PF=   inf  Sharpe=193.00  DD=   nan%  Final=$       nan  TIM=49.1%  Trades=93547
+   S1 XRPUSDT    15m   $ 10000   25x  PF=2699.19  Sharpe=191.91  DD=   nan%  Final=$       nan  TIM=49.1%  Trades=93547
+   S2 XRPUSDT    15m   $    50   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S2 XRPUSDT    15m   $    50   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S2 XRPUSDT    15m   $ 10000   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S2 XRPUSDT    15m   $ 10000   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S3 XRPUSDT    15m   $    50   10x  PF= 23.09  Sharpe= 17.84  DD=   nan%  Final=$       nan  TIM=42.7%  Trades=6180
+   S3 XRPUSDT    15m   $    50   25x  PF= 23.09  Sharpe= 17.84  DD=   nan%  Final=$       nan  TIM=42.7%  Trades=6180
+   S3 XRPUSDT    15m   $ 10000   10x  PF= 22.92  Sharpe= 17.78  DD=   nan%  Final=$       nan  TIM=42.7%  Trades=6174
+   S3 XRPUSDT    15m   $ 10000   25x  PF= 22.92  Sharpe= 17.78  DD=   nan%  Final=$       nan  TIM=42.7%  Trades=6174
+   S4 XRPUSDT    15m   $    50   10x  PF=  1.02  Sharpe=  0.08  DD=-22.48%  Final=$     50.09  TIM= 0.7%  Trades= 403
+   S4 XRPUSDT    15m   $    50   25x  PF=  1.02  Sharpe=  0.08  DD=-22.48%  Final=$     50.09  TIM= 0.7%  Trades= 403
+   S4 XRPUSDT    15m   $ 10000   10x  PF=  1.02  Sharpe=  0.08  DD=-22.48%  Final=$  10018.69  TIM= 0.7%  Trades= 403
+   S4 XRPUSDT    15m   $ 10000   25x  PF=  1.02  Sharpe=  0.08  DD=-22.48%  Final=$  10018.69  TIM= 0.7%  Trades= 403
+   S5 XRPUSDT    15m   $    50   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S5 XRPUSDT    15m   $    50   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S5 XRPUSDT    15m   $ 10000   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S5 XRPUSDT    15m   $ 10000   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S1 XRPUSDT    1d    $    50   10x  PF= 51.35  Sharpe=147.39  DD=-36.32%  Final=$702730183938011173630849474017186522125565952.00  TIM=58.4%  Trades=1160
+   S1 XRPUSDT    1d    $    50   25x  PF=  3.30  Sharpe= 28.80  DD=-100.00%  Final=$      0.00  TIM= 3.8%  Trades=1160
+   S1 XRPUSDT    1d    $ 10000   10x  PF= 51.35  Sharpe=147.39  DD=-36.32%  Final=$140546036787602126975868875403938177205340733440.00  TIM=58.4%  Trades=1160
+   S1 XRPUSDT    1d    $ 10000   25x  PF=  3.30  Sharpe= 28.80  DD=-100.00%  Final=$      0.00  TIM= 3.8%  Trades=1160
+   S2 XRPUSDT    1d    $    50   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S2 XRPUSDT    1d    $    50   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S2 XRPUSDT    1d    $ 10000   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S2 XRPUSDT    1d    $ 10000   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S3 XRPUSDT    1d    $    50   10x  PF=  0.91  Sharpe= -2.81  DD=-24.15%  Final=$     41.57  TIM=41.4%  Trades=  54
+   S3 XRPUSDT    1d    $    50   25x  PF=  0.91  Sharpe= -2.81  DD=-24.15%  Final=$     41.57  TIM=41.4%  Trades=  54
+   S3 XRPUSDT    1d    $ 10000   10x  PF=  0.91  Sharpe= -2.81  DD=-24.15%  Final=$   8313.75  TIM=41.4%  Trades=  54
+   S3 XRPUSDT    1d    $ 10000   25x  PF=  0.91  Sharpe= -2.81  DD=-24.15%  Final=$   8313.75  TIM=41.4%  Trades=  54
+   S4 XRPUSDT    1d    $    50   10x  PF=  1.00  Sharpe=  0.08  DD=-36.94%  Final=$     47.03  TIM=60.7%  Trades= 347
+   S4 XRPUSDT    1d    $    50   25x  PF=  1.00  Sharpe=  0.08  DD=-36.94%  Final=$     47.03  TIM=60.7%  Trades= 347
+   S4 XRPUSDT    1d    $ 10000   10x  PF=  1.00  Sharpe=  0.08  DD=-36.94%  Final=$   9406.14  TIM=60.7%  Trades= 347
+   S4 XRPUSDT    1d    $ 10000   25x  PF=  1.00  Sharpe=  0.08  DD=-36.94%  Final=$   9406.14  TIM=60.7%  Trades= 347
+   S5 XRPUSDT    1d    $    50   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S5 XRPUSDT    1d    $    50   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S5 XRPUSDT    1d    $ 10000   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S5 XRPUSDT    1d    $ 10000   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S1 XRPUSDT    1h    $    50   10x  PF=2317.17  Sharpe=190.19  DD=   nan%  Final=$       nan  TIM=49.4%  Trades=23538
+   S1 XRPUSDT    1h    $    50   25x  PF= 79.88  Sharpe=151.78  DD=   nan%  Final=$       nan  TIM=49.4%  Trades=23538
+   S1 XRPUSDT    1h    $ 10000   10x  PF=2299.89  Sharpe=190.88  DD=   nan%  Final=$       nan  TIM=49.4%  Trades=23538
+   S1 XRPUSDT    1h    $ 10000   25x  PF= 79.28  Sharpe=151.24  DD=   nan%  Final=$       nan  TIM=49.4%  Trades=23538
+   S2 XRPUSDT    1h    $    50   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S2 XRPUSDT    1h    $    50   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S2 XRPUSDT    1h    $ 10000   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S2 XRPUSDT    1h    $ 10000   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S3 XRPUSDT    1h    $    50   10x  PF=  1.23  Sharpe=  1.85  DD=-36.39%  Final=$   1286.25  TIM=45.8%  Trades=1386
+   S3 XRPUSDT    1h    $    50   25x  PF=  1.23  Sharpe=  1.85  DD=-36.39%  Final=$   1286.25  TIM=45.8%  Trades=1386
+   S3 XRPUSDT    1h    $ 10000   10x  PF=  1.23  Sharpe=  1.85  DD=-36.39%  Final=$ 257249.33  TIM=45.8%  Trades=1386
+   S3 XRPUSDT    1h    $ 10000   25x  PF=  1.23  Sharpe=  1.85  DD=-36.39%  Final=$ 257249.33  TIM=45.8%  Trades=1386
+   S4 XRPUSDT    1h    $    50   10x  PF=  0.90  Sharpe= -1.32  DD=-58.68%  Final=$     26.55  TIM= 5.0%  Trades= 530
+   S4 XRPUSDT    1h    $    50   25x  PF=  0.90  Sharpe= -1.32  DD=-58.68%  Final=$     26.55  TIM= 5.0%  Trades= 530
+   S4 XRPUSDT    1h    $ 10000   10x  PF=  0.90  Sharpe= -1.32  DD=-58.68%  Final=$   5310.39  TIM= 5.0%  Trades= 530
+   S4 XRPUSDT    1h    $ 10000   25x  PF=  0.90  Sharpe= -1.32  DD=-58.68%  Final=$   5310.39  TIM= 5.0%  Trades= 530
+   S5 XRPUSDT    1h    $    50   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S5 XRPUSDT    1h    $    50   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S5 XRPUSDT    1h    $ 10000   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S5 XRPUSDT    1h    $ 10000   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S1 XRPUSDT    4h    $    50   10x  PF=816.35  Sharpe=169.50  DD=-23.80%  Final=$64673188526159849017908930841041712248875305269664045276503845551504485519761504185041190674450809852179304673254612375268685176264485196595736561531624625688748394707807044773051381137773828631798605135847882752.00  TIM=48.1%  Trades=5731
+   S1 XRPUSDT    4h    $    50   25x  PF= 28.26  Sharpe=120.62  DD=-78.75%  Final=$268864286294797163357656331804833772270657511225123576846828844830821341320461669964016742446512020706964136447959286852460811774380261173108152852105391980048076433784832.00  TIM=48.1%  Trades=5731
+   S1 XRPUSDT    4h    $ 10000   10x  PF=816.35  Sharpe=169.50  DD=-23.80%  Final=$12934637705231928615765865571960741768232532179674049110389388729317244766123193329798127044509526387841460090929951775778881405625203111862767588892962859119996391598416158517915185887616666597405989088805273993216.00  TIM=48.1%  Trades=5731
+   S1 XRPUSDT    4h    $ 10000   25x  PF= 28.26  Sharpe=120.62  DD=-78.75%  Final=$53772857258959215572305264730434518151518731295964219223474401934130696164185437250000173538429755765444191371091556213496314599293916810638760079382217823355970580243283968.00  TIM=48.1%  Trades=5731
+   S2 XRPUSDT    4h    $    50   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S2 XRPUSDT    4h    $    50   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S2 XRPUSDT    4h    $ 10000   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S2 XRPUSDT    4h    $ 10000   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S3 XRPUSDT    4h    $    50   10x  PF=  0.96  Sharpe= -1.24  DD=-32.18%  Final=$     38.54  TIM=45.0%  Trades= 345
+   S3 XRPUSDT    4h    $    50   25x  PF=  0.96  Sharpe= -1.24  DD=-32.18%  Final=$     38.54  TIM=45.0%  Trades= 345
+   S3 XRPUSDT    4h    $ 10000   10x  PF=  0.96  Sharpe= -1.24  DD=-32.18%  Final=$   7707.33  TIM=45.0%  Trades= 345
+   S3 XRPUSDT    4h    $ 10000   25x  PF=  0.96  Sharpe= -1.24  DD=-32.18%  Final=$   7707.33  TIM=45.0%  Trades= 345
+   S4 XRPUSDT    4h    $    50   10x  PF=  0.98  Sharpe= -0.61  DD=-27.49%  Final=$     40.41  TIM=20.0%  Trades= 534
+   S4 XRPUSDT    4h    $    50   25x  PF=  0.98  Sharpe= -0.61  DD=-27.49%  Final=$     40.41  TIM=20.0%  Trades= 534
+   S4 XRPUSDT    4h    $ 10000   10x  PF=  0.98  Sharpe= -0.61  DD=-27.49%  Final=$   8081.02  TIM=20.0%  Trades= 534
+   S4 XRPUSDT    4h    $ 10000   25x  PF=  0.98  Sharpe= -0.61  DD=-27.49%  Final=$   8081.02  TIM=20.0%  Trades= 534
+   S5 XRPUSDT    4h    $    50   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S5 XRPUSDT    4h    $    50   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$     50.00  TIM= 0.0%  Trades=   0
+   S5 XRPUSDT    4h    $ 10000   10x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+   S5 XRPUSDT    4h    $ 10000   25x  PF=   inf  Sharpe=  0.00  DD=  0.00%  Final=$  10000.00  TIM= 0.0%  Trades=   0
+
+Completed 480 runs in 423.7s
+Saved /data/data/com.termux/files/home/cryptostrats/results/all_runs.json

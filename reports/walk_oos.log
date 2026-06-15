@@ -1,0 +1,13 @@
+Wrote /data/data/com.termux/files/home/cryptostrats/reports/oos_results.csv (480 rows, 483.7s)
+
+=== OOS Forward Validation Summary ===
+Total scenarios: 480
+Valid OOS: 480
+OOS passed (forward validation): 106
+
+By strategy:
+  S1:  54/ 96 passed OOS    avg IS sharpe= 154.09   OOS sharpe= 159.71   avg OOS DD= -11.5%
+  S2:   0/ 96 passed OOS    avg IS sharpe=   0.00   OOS sharpe=   0.00   avg OOS DD=   0.0%
+  S3:  36/ 96 passed OOS    avg IS sharpe=   6.08   OOS sharpe=   5.70   avg OOS DD= -24.5%
+  S4:  16/ 96 passed OOS    avg IS sharpe=  -0.90   OOS sharpe=  -3.29   avg OOS DD= -16.6%
+  S5:   0/ 96 passed OOS    avg IS sharpe=   0.00   OOS sharpe=   0.00   avg OOS DD=   0.0%

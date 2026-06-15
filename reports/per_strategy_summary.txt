@@ -1,0 +1,9 @@
+# Per-strategy aggregated verdict (across all scenarios, by trustworthy metrics)
+
+| Strategy | # runs | # Profitable | # Survived (PF>1.05, DD>-80%, trades>=10) | Avg Sharpe | Avg MaxDD | Avg Win% |
+|---|---|---|---|---|---|---|
+| S1 | 96 | 40 | 40 | 161.03 | -22.9% | 47.0% |
+| S2 | 96 | 0 | 0 | 0.00 | 0.0% | 0.0% |
+| S3 | 96 | 52 | 40 | 5.38 | -29.4% | 44.1% |
+| S4 | 96 | 28 | 12 | -1.33 | -37.3% | 52.0% |
+| S5 | 96 | 0 | 0 | 0.00 | 0.0% | 0.0% |

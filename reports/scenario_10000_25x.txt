@@ -1,0 +1,24 @@
+== Scenario: $10000 starting equity, 25x max leverage ==
+Valid runs in scenario: 21
+
+ # strategy                  sym        tf    trades     PF    shrp  sortno   maxDD  win%   TIM  composite_score
+ 1 S1_DualMomentum           BTCUSDT    4h      6931 114.92  173.04  203.70  -23.3% 98.3% 54.9%  score=12.57
+ 2 S1_DualMomentum           ETHUSDT    4h      6628  55.34  156.87  187.82  -30.7% 96.5% 54.5%  score=12.41
+ 3 S1_DualMomentum           BNBUSDT    4h      6311  48.32  150.60  159.96  -37.9% 96.2% 53.9%  score=12.26
+ 4 S1_DualMomentum           BTCUSDT    1d      1451  13.10  132.80  187.78  -43.6% 88.1% 68.9%  score=12.26
+ 5 S3_RSI2_MeanRev           BNBUSDT    1h      1549   6.19    9.07  120.38  -33.3% 52.2% 42.5%  score=12.02
+ 6 S1_DualMomentum           SOLUSDT    4h      5285  18.73  114.70  129.15  -56.0% 91.6% 50.8%  score=11.85
+ 7 S3_RSI2_MeanRev           BTCUSDT    1h      1684   8.67   10.56  150.05  -41.4% 52.9% 39.4%  score=11.83
+ 8 S1_DualMomentum           SOLUSDT    1d       966   5.23   76.90  113.19  -57.1% 74.3% 55.7%  score=11.79
+ 9 S1_DualMomentum           ETHUSDT    1d      1278   7.33  100.10  123.21  -73.8% 82.7% 63.0%  score=11.57
+10 S1_DualMomentum           XRPUSDT    4h      5731  28.26  120.62  101.78  -78.8% 94.4% 48.1%  score=11.38
+11 S3_RSI2_MeanRev           SOLUSDT    15m     5662  10.63   12.26  232.54  -70.8% 52.3% 40.6%  score=11.25
+12 S3_RSI2_MeanRev           ETHUSDT    1h      1536   3.52    6.12   53.19  -53.0% 52.6% 40.5%  score=10.19
+13 S3_RSI2_MeanRev           SOLUSDT    4h       330   1.09    2.93    2.14  -20.9% 52.1% 41.5%  score=6.46
+14 S3_RSI2_MeanRev           XRPUSDT    1h      1386   1.23    1.85    4.73  -36.4% 52.5% 45.8%  score=6.15
+15 S3_RSI2_MeanRev           DOGEUSDT   1h      1216   1.17    1.59    3.83  -31.6% 51.6% 45.1%  score=6.04
+16 S3_RSI2_MeanRev           SOLUSDT    1h      1386   1.07    1.13    1.76  -34.3% 52.1% 42.0%  score=5.63
+17 S3_RSI2_MeanRev           BNBUSDT    1d        68   1.10    3.04    2.18  -11.0% 52.0% 42.1%  score=5.42
+18 S4_FundingProxy_BarRB     DOGEUSDT   1h       674   1.07    0.91    0.24  -26.2% 54.0%  5.9%  score=5.33
+19 S3_RSI2_MeanRev           BTCUSDT    1d        67   1.06    1.85    1.19  -16.1% 52.5% 35.7%  score=4.62
+20 S4_FundingProxy_BarRB     ETHUSDT    15m      115   1.10    0.22    0.02  -21.9% 50.2%  0.2%  score=3.60

@@ -1,0 +1,73 @@
+[fetch] BTCUSDT 15m futures 2019-01-01..2025-06-15
+  saved 202170 bars (52.8s)
+[fetch] BTCUSDT 1h futures 2019-01-01..2025-06-15
+  saved 50544 bars (13.5s)
+[fetch] BTCUSDT 4h futures 2019-01-01..2025-06-15
+  saved 12637 bars (3.3s)
+[cache] BTCUSDT 1d: 2107 bars
+[fetch] ETHUSDT 15m futures 2019-01-01..2025-06-15
+  saved 194530 bars (81.1s)
+[fetch] ETHUSDT 1h futures 2019-01-01..2025-06-15
+  saved 48634 bars (14.4s)
+[fetch] ETHUSDT 4h futures 2019-01-01..2025-06-15
+  saved 12160 bars (3.2s)
+[fetch] ETHUSDT 1d futures 2019-01-01..2025-06-15
+  saved 2027 bars (0.6s)
+[fetch] SOLUSDT 15m futures 2019-01-01..2025-06-15
+  saved 166501 bars (44.6s)
+[fetch] SOLUSDT 1h futures 2019-01-01..2025-06-15
+  saved 41626 bars (10.9s)
+[fetch] SOLUSDT 4h futures 2019-01-01..2025-06-15
+  saved 10408 bars (2.9s)
+[fetch] SOLUSDT 1d futures 2019-01-01..2025-06-15
+  saved 1735 bars (0.4s)
+[fetch] BNBUSDT 15m futures 2019-01-01..2025-06-15
+  saved 187329 bars (49.3s)
+[fetch] BNBUSDT 1h futures 2019-01-01..2025-06-15
+  saved 46833 bars (11.8s)
+[fetch] BNBUSDT 4h futures 2019-01-01..2025-06-15
+  saved 11709 bars (2.9s)
+[fetch] BNBUSDT 1d futures 2019-01-01..2025-06-15
+  saved 1952 bars (0.5s)
+[fetch] DOGEUSDT 15m futures 2019-01-01..2025-06-15
+  saved 172829 bars (49.1s)
+[fetch] DOGEUSDT 1h futures 2019-01-01..2025-06-15
+  saved 43208 bars (10.9s)
+[fetch] DOGEUSDT 4h futures 2019-01-01..2025-06-15
+  saved 10803 bars (3.2s)
+[fetch] DOGEUSDT 1d futures 2019-01-01..2025-06-15
+  saved 1801 bars (0.4s)
+[fetch] XRPUSDT 15m futures 2019-01-01..2025-06-15
+  saved 190688 bars (51.1s)
+[fetch] XRPUSDT 1h futures 2019-01-01..2025-06-15
+  saved 47673 bars (16.0s)
+[fetch] XRPUSDT 4h futures 2019-01-01..2025-06-15
+  saved 11919 bars (2.9s)
+[fetch] XRPUSDT 1d futures 2019-01-01..2025-06-15
+  saved 1987 bars (0.4s)
+
+Summary:
+  ('BTCUSDT', '15m', 202170, 'fetched 52.8s')
+  ('BTCUSDT', '1h', 50544, 'fetched 13.5s')
+  ('BTCUSDT', '4h', 12637, 'fetched 3.3s')
+  ('BTCUSDT', '1d', 2107, 'cached')
+  ('ETHUSDT', '15m', 194530, 'fetched 81.1s')
+  ('ETHUSDT', '1h', 48634, 'fetched 14.4s')
+  ('ETHUSDT', '4h', 12160, 'fetched 3.2s')
+  ('ETHUSDT', '1d', 2027, 'fetched 0.6s')
+  ('SOLUSDT', '15m', 166501, 'fetched 44.6s')
+  ('SOLUSDT', '1h', 41626, 'fetched 10.9s')
+  ('SOLUSDT', '4h', 10408, 'fetched 2.9s')
+  ('SOLUSDT', '1d', 1735, 'fetched 0.4s')
+  ('BNBUSDT', '15m', 187329, 'fetched 49.3s')
+  ('BNBUSDT', '1h', 46833, 'fetched 11.8s')
+  ('BNBUSDT', '4h', 11709, 'fetched 2.9s')
+  ('BNBUSDT', '1d', 1952, 'fetched 0.5s')
+  ('DOGEUSDT', '15m', 172829, 'fetched 49.1s')
+  ('DOGEUSDT', '1h', 43208, 'fetched 10.9s')
+  ('DOGEUSDT', '4h', 10803, 'fetched 3.2s')
+  ('DOGEUSDT', '1d', 1801, 'fetched 0.4s')
+  ('XRPUSDT', '15m', 190688, 'fetched 51.1s')
+  ('XRPUSDT', '1h', 47673, 'fetched 16.0s')
+  ('XRPUSDT', '4h', 11919, 'fetched 2.9s')
+  ('XRPUSDT', '1d', 1987, 'fetched 0.4s')
